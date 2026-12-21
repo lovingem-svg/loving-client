@@ -5,232 +5,378 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#130b13">
-<meta name="description" content="Loving Client is a free Minecraft Java Edition launcher and in-game client with profiles, mods, performance tools, skins, capes, and more.">
+<meta name="description" content="Loving Client is a free Minecraft launcher and in-game client with profiles, mods, performance tools, skins, servers, and more.">
 <title>Loving Client | Minecraft, with a little more love</title>
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+<style>
+.legal-notice {
+  max-width: 900px;
+  margin: 22px auto 0;
+  padding: 16px 20px;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 14px;
+  background: rgba(255,255,255,.06);
+  color: #f2eaf2;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.download-platforms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin: 26px 0;
+}
+.download-platform {
+  padding: 20px;
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 16px;
+  background: rgba(255,255,255,.045);
+}
+.download-platform h3 {
+  margin: 0 0 8px;
+}
+.download-platform p {
+  font-size: 13px;
+  opacity: .8;
+  line-height: 1.6;
+}
+.download-platform .button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 12px;
+  text-align: center;
+}
+.mac-help {
+  margin-top: 16px;
+  padding: 13px;
+  border-radius: 10px;
+  background: rgba(255,255,255,.07);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.site-disclaimer {
+  max-width: 1000px;
+  margin: 18px auto;
+  padding: 18px 20px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.9;
+  color: #d8cbd8;
+}
+.site-disclaimer a {
+  color: inherit;
+  text-decoration: underline;
+}
+</style>
 </head>
 
 <body>
 
 <header class="nav">
-<a class="brand" href="#top">
-<img src="assets/logo.png" alt="Loving Client logo">
-<span>Loving Client</span>
-</a>
-<nav>
-<a href="#features">Features</a>
-<a href="#screenshots">Screenshots</a>
-<a href="#faq">FAQ</a>
-<a class="nav-cta" href="#download">Get the launcher</a>
-</nav>
-<button class="menu" aria-label="Toggle menu">☰</button>
+  <a class="brand" href="#top">
+    <img src="assets/logo.png" alt="Loving Client logo">
+    <span>Loving Client</span>
+  </a>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="#faq">FAQ</a>
+    <a class="nav-cta" href="#download">Get the launcher</a>
+  </nav>
+  <button class="menu" aria-label="Toggle menu">☰</button>
 </header>
 
 <main id="top">
 
 <section class="hero">
-<div class="hero-bg"></div>
-<div class="hero-content">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="eyebrow">
+      <span class="dot"></span>
+      A Minecraft launcher + in-game client
+    </div>
 
-<div class="eyebrow">
-<span class="dot"></span> A Minecraft launcher + in-game client
-</div>
+    <div class="legal-notice">
+      Loving Client is a free launcher for Minecraft: Java Edition.
+      You sign in on Microsoft's own page with an account that owns the game.
+      There is no offline or cracked mode.
+      Minecraft's files are downloaded from Mojang and are never shared by us.
+    </div>
 
-<div style="max-width:700px;margin:18px auto 24px;padding:16px 20px;border:1px solid rgba(255,138,203,.35);border-radius:14px;background:rgba(19,11,19,.75);color:#fff;font-size:13px;line-height:1.8;text-align:center;">
-<strong style="color:#ff8acb;">FREE MINECRAFT JAVA EDITION LAUNCHER</strong><br>
-Loving Client is a free launcher for Minecraft: Java Edition. You sign in on Microsoft's own page with an account that owns the game. There is no offline or cracked mode. Minecraft's files are downloaded from Mojang and are never shared by us.
-</div>
+    <img class="hero-logo" src="assets/logo.png" alt="Loving Client">
 
-<img class="hero-logo" src="assets/logo.png" alt="Loving Client">
+    <h1>Your world.<br><span>Your way to play.</span></h1>
 
-<h1>Your world.<br><span>Your way to play.</span></h1>
+    <p>
+      One cozy home for your Minecraft profiles, mods, performance tools,
+      skins, servers, music, and more.
+    </p>
 
-<p>One cozy home for your Minecraft profiles, mods, performance tools, skins, servers, music, and more.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#download">
+        Explore Loving Client <span>↗</span>
+      </a>
+      <a class="button secondary" href="#screenshots">See it in action</a>
+    </div>
 
-<div class="hero-actions">
-<a class="button primary" href="#download">Explore Loving Client <span>↗</span></a>
-<a class="button secondary" href="#screenshots">See it in action</a>
-</div>
+    <div class="platform-note">
+      Built for Windows 10/11 · macOS support in the project
+    </div>
+  </div>
 
-<div class="platform-note">Built for Windows 10/11 · macOS support in the project</div>
-
-</div>
-
-<div class="hero-art">
-<img src="assets/banner-lava.png" alt="Loving Client pixel-art banner">
-<div class="floating-tag">♥ Made with love</div>
-</div>
+  <div class="hero-art">
+    <img src="assets/banner-lava.png" alt="Loving Client pixel-art banner">
+    <div class="floating-tag">♥ Made with love</div>
+  </div>
 </section>
 
 <section class="ticker">
-<span>PROFILES</span><i>✦</i>
-<span>MODS & PACKS</span><i>✦</i>
-<span>SKINS & CAPES</span><i>✦</i>
-<span>PERFORMANCE</span><i>✦</i>
-<span>YOUR MINECRAFT</span>
+  <span>PROFILES</span><i>✦</i>
+  <span>MODS & PACKS</span><i>✦</i>
+  <span>SKINS & CAPES</span><i>✦</i>
+  <span>PERFORMANCE</span><i>✦</i>
+  <span>YOUR MINECRAFT</span>
 </section>
 
 <section class="section intro" id="features">
-<div class="section-heading">
-<div class="eyebrow">THE CLIENT</div>
-<h2>Everything you need.<br><span>All in one place.</span></h2>
-<p>Loving Client brings your Minecraft setup together, from choosing a version to fine-tuning your in-game experience.</p>
-</div>
+  <div class="section-heading">
+    <div class="eyebrow">THE CLIENT</div>
+    <h2>Everything you need.<br><span>All in one place.</span></h2>
+    <p>
+      Loving Client brings your Minecraft setup together, from choosing a
+      version to fine-tuning your in-game experience.
+    </p>
+  </div>
 
-<div class="feature-grid">
+  <div class="feature-grid">
+    <article class="feature">
+      <div class="feature-icon">▦</div>
+      <h3>Profiles made easy</h3>
+      <p>Create separate Vanilla, Fabric, Forge, NeoForge, and Quilt profiles, and pick the Minecraft version you want to play.</p>
+    </article>
 
-<article class="feature">
-<div class="feature-icon">▦</div>
-<h3>Profiles made easy</h3>
-<p>Create separate Vanilla, Fabric, Forge, NeoForge, and Quilt profiles, and pick the Minecraft version you want to play.</p>
-</article>
+    <article class="feature">
+      <div class="feature-icon">✧</div>
+      <h3>Mods & modpacks</h3>
+      <p>Browse supported Modrinth and CurseForge content, install packs, and add your own mod or resource-pack files.</p>
+    </article>
 
-<article class="feature">
-<div class="feature-icon">✧</div>
-<h3>Mods & modpacks</h3>
-<p>Browse supported Modrinth and CurseForge content, install packs, and add your own mod or resource-pack files.</p>
-</article>
+    <article class="feature">
+      <div class="feature-icon">♡</div>
+      <h3>Skins & capes</h3>
+      <p>Keep a skin library, preview skins in 3D, switch between saved looks, and manage available capes.</p>
+    </article>
 
-<article class="feature">
-<div class="feature-icon">♡</div>
-<h3>Skins & capes</h3>
-<p>Keep a skin library, preview skins in 3D, switch between saved looks, and manage available capes.</p>
-</article>
+    <article class="feature">
+      <div class="feature-icon">⌁</div>
+      <h3>Performance focused</h3>
+      <p>Modded profiles can use a curated performance pack, tuned Java options, and profile-specific settings.</p>
+    </article>
 
-<article class="feature">
-<div class="feature-icon">⌁</div>
-<h3>Performance focused</h3>
-<p>Modded profiles can use a curated performance pack, tuned Java options, and profile-specific settings.</p>
-</article>
+    <article class="feature">
+      <div class="feature-icon">♫</div>
+      <h3>Music & presence</h3>
+      <p>Enjoy original launcher music, Spotify controls, and optional Discord Rich Presence integrations.</p>
+    </article>
 
-<article class="feature">
-<div class="feature-icon">♫</div>
-<h3>Music & presence</h3>
-<p>Enjoy original launcher music, Spotify controls, and optional Discord Rich Presence integrations.</p>
-</article>
-
-<article class="feature">
-<div class="feature-icon">▣</div>
-<h3>In-game tools</h3>
-<p>Open the Loving menu in-game for HUD customization, chat tabs, keybinds, and a collection of client-side tools.</p>
-</article>
-
-</div>
+    <article class="feature">
+      <div class="feature-icon">▣</div>
+      <h3>In-game tools</h3>
+      <p>Open the Loving menu in-game for HUD customization, chat tabs, keybinds, and a collection of client-side tools.</p>
+    </article>
+  </div>
 </section>
 
 <section class="showcase" id="screenshots">
-<div class="section-heading centered">
-<div class="eyebrow">A LITTLE LOOK AROUND</div>
-<h2>Made for your <span>play style.</span></h2>
-<p>A peek at the launcher and its features.</p>
-</div>
+  <div class="section-heading centered">
+    <div class="eyebrow">A LITTLE LOOK AROUND</div>
+    <h2>Made for your <span>play style.</span></h2>
+    <p>A peek at the launcher and its features.</p>
+  </div>
 
-<div class="shots">
+  <div class="shots">
+    <figure class="shot wide">
+      <img src="assets/launcher-home.png" alt="Loving Client launcher home screen">
+      <figcaption><b>Your home base</b><span>Launcher home</span></figcaption>
+    </figure>
 
-<figure class="shot wide">
-<img src="assets/launcher-home.png" alt="Loving Client launcher home screen">
-<figcaption><b>Your home base</b><span>Launcher home</span></figcaption>
-</figure>
+    <figure class="shot">
+      <img src="assets/version-picker.png" alt="Minecraft version and loader picker">
+      <figcaption><b>Pick your setup</b><span>Versions and loaders</span></figcaption>
+    </figure>
 
-<figure class="shot">
-<img src="assets/version-picker.png" alt="Minecraft version and loader picker">
-<figcaption><b>Pick your setup</b><span>Versions and loaders</span></figcaption>
-</figure>
+    <figure class="shot">
+      <img src="assets/store.png" alt="Loving Client store screen">
+      <figcaption><b>Personalize it</b><span>Store and cosmetics</span></figcaption>
+    </figure>
 
-<figure class="shot">
-<img src="assets/store.png" alt="Loving Client store screen">
-<figcaption><b>Personalize it</b><span>Store and cosmetics</span></figcaption>
-</figure>
-
-<figure class="shot wide">
-<img src="assets/music.png" alt="Loving Client music interface">
-<figcaption><b>Set the mood</b><span>Music controls</span></figcaption>
-</figure>
-
-</div>
+    <figure class="shot wide">
+      <img src="assets/music.png" alt="Loving Client music interface">
+      <figcaption><b>Set the mood</b><span>Music controls</span></figcaption>
+    </figure>
+  </div>
 </section>
 
 <section class="download" id="download">
-<div class="download-card">
-<div class="download-copy">
-<div class="eyebrow">READY WHEN YOU ARE</div>
-<h2>Bring a little<br><span>more love</span> to Minecraft.</h2>
-<p>The Loving Client Windows installer is available from the project owner. A public download link will be added here when an official release page is published.</p>
-<div class="download-actions">
-<span class="button disabled">Windows download coming soon</span>
-</div>
-<small>Only download installers from a source you trust.</small>
-</div>
-<img src="assets/banner-night.png" alt="Loving Client night-themed pixel art">
-</div>
+  <div class="download-card">
+    <div class="download-copy">
+      <div class="eyebrow">READY WHEN YOU ARE</div>
+      <h2>Bring a little<br><span>more love</span> to Minecraft.</h2>
+
+      <p>
+        Loving Client is free to download and use.
+        Choose the version that matches your computer.
+      </p>
+
+      <div class="download-platforms">
+
+        <div class="download-platform">
+          <h3>Windows</h3>
+          <p>For Windows 10 and Windows 11.</p>
+
+          <a class="button primary"
+             href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-Setup.exe">
+            Windows Installer
+          </a>
+
+          <a class="button secondary"
+             href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-Portable.exe">
+            Windows Portable
+          </a>
+        </div>
+
+        <div class="download-platform">
+          <h3>macOS</h3>
+          <p>Choose the build that matches your Mac.</p>
+
+          <a class="button primary"
+             href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-mac-arm64.dmg">
+            Apple Silicon Mac
+          </a>
+
+          <a class="button secondary"
+             href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-mac-x64.dmg">
+            Intel Mac
+          </a>
+
+          <a class="button secondary"
+             href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-mac-legacy-x64.dmg">
+            Legacy Intel Mac
+          </a>
+
+          <div class="mac-help">
+            <strong>First time only:</strong>
+            Right-click Loving Client and choose Open, or go to
+            System Settings → Privacy & Security → Open Anyway.
+          </div>
+        </div>
+
+      </div>
+
+      <small>
+        Only download installers from the official Loving Client GitHub releases.
+      </small>
+    </div>
+
+    <img src="assets/banner-night.png" alt="Loving Client night-themed pixel art">
+  </div>
 </section>
 
 <section class="faq section" id="faq">
-<div class="section-heading">
-<div class="eyebrow">GOOD TO KNOW</div>
-<h2>Quick <span>answers.</span></h2>
-</div>
+  <div class="section-heading">
+    <div class="eyebrow">GOOD TO KNOW</div>
+    <h2>Quick <span>answers.</span></h2>
+  </div>
 
-<div class="faq-list">
+  <div class="faq-list">
+    <details>
+      <summary>What is Loving Client?</summary>
+      <p>
+        Loving Client is a third-party Minecraft launcher and in-game client
+        project. It combines profile management, mod and pack browsing,
+        skins, performance features, and optional integrations.
+      </p>
+    </details>
 
-<details>
-<summary>What is Loving Client?</summary>
-<p>Loving Client is a third-party Minecraft launcher and in-game client project. It combines profile management, mod and pack browsing, skins, performance features, and optional integrations.</p>
-</details>
+    <details>
+      <summary>Does Microsoft sign-in work yet?</summary>
+      <p>
+        Microsoft account sign-in for Minecraft may require the launcher's
+        Application (client) ID to be reviewed and approved by
+        Mojang/Minecraft. Approval is separate from this website and is
+        not guaranteed by publishing it.
+      </p>
+    </details>
 
-<details>
-<summary>Does Microsoft sign-in work yet?</summary>
-<p>Microsoft account sign-in for Minecraft may require the launcher's Application (client) ID to be reviewed and approved by Mojang/Minecraft. Approval is separate from this website and is not guaranteed by publishing it.</p>
-</details>
+    <details>
+      <summary>Is Loving Client an official Minecraft product?</summary>
+      <p>
+        No. Loving Client is an independent, third-party project and is not
+        affiliated with, endorsed by, or sponsored by Mojang or Microsoft.
+      </p>
+    </details>
 
-<details>
-<summary>Is Loving Client an official Minecraft product?</summary>
-<p>No. Loving Client is an independent, third-party project and is not affiliated with, endorsed by, or sponsored by Mojang or Microsoft.</p>
-</details>
+    <details>
+      <summary>Which platforms are supported?</summary>
+      <p>
+        The project includes Windows and macOS build configurations.
+        Check the release notes for currently tested versions.
+      </p>
+    </details>
 
-<details>
-<summary>Which platforms are supported?</summary>
-<p>The supplied project includes a Windows 10/11 launcher build and macOS build configuration. Check the release notes for the current tested versions.</p>
-</details>
-
-</div>
+    <details>
+      <summary>Is Loving Client free?</summary>
+      <p>
+        Yes. Loving Client is free to download and use.
+        Optional creator content or purchases do not make the core launcher
+        require a subscription or activation key.
+      </p>
+    </details>
+  </div>
 </section>
 
 </main>
 
-<footer style="text-align:center;padding:35px 20px;">
+<footer>
+  <a class="brand" href="#top">
+    <img src="assets/logo.png" alt="">
+    <span>Loving Client</span>
+  </a>
 
-<a class="brand" href="#top">
-<img src="assets/logo.png" alt="Loving Client logo">
-<span>Loving Client</span>
-</a>
+  <p>An independent Minecraft launcher project.</p>
 
-<div style="max-width:800px;margin:24px auto 18px;padding:20px;border:1px solid rgba(255,138,203,.45);border-radius:14px;background:#130b13;color:#fff;font-size:14px;font-weight:800;line-height:2;">
-NOT AN OFFICIAL MINECRAFT PRODUCT.<br>
-NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>
-Made by @rma.<br>
-Contact: <a href="mailto:lovingclient@hotmail.com" style="color:#ff8acb;text-decoration:underline;">lovingclient@hotmail.com</a>
-</div>
+  <div class="site-disclaimer">
+    <strong>NOT AN OFFICIAL MINECRAFT PRODUCT.</strong><br>
+    NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.<br>
+    Made by @rma.<br>
+    Contact:
+    <a href="mailto:lovingclient@hotmail.com">lovingclient@hotmail.com</a>
+  </div>
 
-<span class="copyright">© <span id="year"></span> Loving Client</span>
-
+  <span class="copyright">
+    © <span id="year"></span> Loving Client
+  </span>
 </footer>
 
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
 document.querySelector('.menu').addEventListener('click', () => {
-document.querySelector('nav').classList.toggle('open');
+  document.querySelector('nav').classList.toggle('open');
 });
 
 document.querySelectorAll('nav a').forEach(a => {
-a.addEventListener('click', () => {
-document.querySelector('nav').classList.remove('open');
-});
+  a.addEventListener('click', () => {
+    document.querySelector('nav').classList.remove('open');
+  });
 });
 </script>
 

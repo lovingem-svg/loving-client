@@ -19,6 +19,7 @@
     <a href="#faq">FAQ</a>
     <a href="support.html">Support</a>
   </nav>
+  <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
   <a class="nav-download" href="#download">Get the launcher <span>↘</span></a>
   <button class="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
 </header>
@@ -138,6 +139,24 @@
 </footer>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
+const themeToggle = document.querySelector('.theme-toggle');
+const savedTheme = localStorage.getItem('loving-client-theme');
+if (savedTheme === 'dark') document.body.dataset.theme = 'dark';
+function updateThemeButton() {
+  const dark = document.body.dataset.theme === 'dark';
+  themeToggle.setAttribute('aria-pressed', String(dark));
+  themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  themeToggle.querySelector('.theme-icon').textContent = dark ? '☀' : '☾';
+  themeToggle.querySelector('.theme-label').textContent = dark ? 'Light mode' : 'Dark mode';
+}
+updateThemeButton();
+themeToggle.addEventListener('click', () => {
+  const dark = document.body.dataset.theme !== 'dark';
+  if (dark) document.body.dataset.theme = 'dark';
+  else delete document.body.dataset.theme;
+  localStorage.setItem('loving-client-theme', dark ? 'dark' : 'light');
+  updateThemeButton();
+});
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('.nav nav');
 menu.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); });

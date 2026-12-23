@@ -7,7 +7,7 @@
 <meta name="description" content="Loving Client is a free Minecraft: Java Edition launcher with personal themes, profiles, mods, in-game tools and more.">
 <title>Loving Client — Make Minecraft feel like yours</title>
 <link rel="icon" href="assets/logo.png">
-<link rel="stylesheet" href="style.css?v=111">
+<link rel="stylesheet" href="style.css?v=112">
 <script src="theme.js?v=108"></script>
 </head>
 <body>
@@ -48,7 +48,7 @@
 <div class="notice-bar"><span class="notice-mark">i</span><p>Loving Client is for Minecraft: Java Edition. Sign in through Microsoft with an account that owns the game. No offline or cracked mode. Minecraft files are downloaded from Mojang, not hosted by us.</p></div>
 
 <section class="quick-list" aria-label="A few things inside Loving Client">
-  <span>46 themes to start with</span><i>✳</i><span>178 wearable extras</span><i>✳</i><span>210 original emotes</span><i>✳</i><span>118 in-game modules</span>
+  <span>46 themes to start with</span><i>✳</i><span>253 wearable extras</span><i>✳</i><span>323 original emotes</span><i>✳</i><span>118 in-game modules</span>
 </section>
 
 <section class="section features" id="features">
@@ -67,7 +67,7 @@
       <img src="assets/my-page.webp?v=108" alt="A customizable Loving Client profile page" loading="lazy">
     </article>
     <article class="feature feature-small">
-      <div class="feature-copy"><span class="feature-count">03 / DRESS IT UP</span><h3>Hats, wings, tails<br>and <em>210 emotes.</em></h3><p>Pick from 178 accessories, adjust their color and size, or make your own emote pose. Supported items show in-game with other Loving Client players.</p></div>
+      <div class="feature-copy"><span class="feature-count">03 / DRESS IT UP</span><h3>Hats, wings, tails<br>and <em>323 emotes.</em></h3><p>Pick from 253 accessories, adjust their color and size, or make your own emote pose. Supported items show in-game with other Loving Client players.</p></div>
       <img src="assets/wardrobe.webp?v=108" alt="Loving Client wardrobe and wearable accessories" loading="lazy">
     </article>
     <article class="feature feature-small">
@@ -177,8 +177,8 @@
       <h3>Cost</h3>
       <details id="q-free"><summary>Is it really free?</summary><p>Yes. There is no subscription, no activation key and no ads. You only need to own Minecraft, which you buy from Mojang and Microsoft, not from us.</p></details>
       <details id="q-donate"><summary>How can I support Loving Client?</summary><p>Use the <a href="https://loving-client-source-production.up.railway.app/donate">Donate button</a>. Tips help pay for the server. They don’t unlock anything and the launcher stays free either way.</p></details>
-      <details id="q-hearts"><summary>What are Hearts?</summary><p>Points inside Loving Client. You earn them for free with daily rewards and achievements and spend them on extras in the store. 43 hats, wings and other accessories are free, and so are 76 of our emotes. The others cost Hearts, once, and then they are yours. Capes are always free, and nothing you buy makes you stronger in the game.</p></details>
-      <details id="q-prices"><summary>What do things cost?</summary><p>You pay once and keep it. Daily rewards alone give you 390 free Hearts a week.</p><ul><li>Gestures, emotes and tails: 100 Hearts</li><li>Hats, glasses and things for your neck: 250 Hearts</li><li>Shoulder friends: 300 Hearts</li><li>Wings and other things for your back: 500 Hearts</li><li>Auras: 600 Hearts</li><li>Avatar frames and launcher colors: 200 to 600 Hearts</li><li>Capes: free</li></ul></details>
+      <details id="q-hearts"><summary>What are Hearts?</summary><p>Points inside Loving Client. You earn them for free with daily rewards and achievements and spend them on extras in the store. 48 hats, wings and other accessories are free, and so are 88 of our emotes. The others cost Hearts, once, and then they are yours. Capes are always free, and nothing you buy makes you stronger in the game.</p></details>
+      <details id="q-prices"><summary>What do things cost?</summary><p>You pay once and keep it. Daily rewards alone give you 390 free Hearts a week.</p><ul><li>Gestures, emotes, tails and paws: 100 Hearts</li><li>Hats, glasses and things for your neck: 250 Hearts</li><li>Shoulder friends: 300 Hearts</li><li>Wings and other things for your back: 500 Hearts</li><li>Auras: 600 Hearts</li><li>Avatar frames and launcher colors: 200 to 600 Hearts</li><li>Capes: free</li></ul></details>
     </section>
     <section class="faq-group" id="faq-fix">
       <h3>When something goes wrong</h3>
@@ -195,7 +195,7 @@
 
 <section class="donate" id="donate">
   <div><h2>Like it? <em>Chip in.</em></h2><p>Loving Client is free to use and stays free. If you want to help pay for the server, you can leave a tip. A tip is a thank-you, so it doesn’t unlock anything.</p>
-  <p id="own-server" hidden><b>Want a server for you and your friends?</b> <a class="lnk" rel="sponsored noopener" target="_blank">Get your own server</a><br><small>Ad: Loving Client gets a share if you buy. You don’t pay more.</small></p></div>
+  <p id="own-server" hidden><b>Want a server for you and your friends?</b><span></span><small>Ad: Loving Client gets a share if you buy. You don’t pay more.</small></p></div>
   <a class="button button-pink" href="https://loving-client-source-production.up.railway.app/donate"><svg viewBox="0 0 16 14" aria-hidden="true"><path d="M2 0h4v2h4V0h4v2h2v5h-2v2h-2v2h-2v2H6v-2H4V9H2V7H0V2h2z"/></svg>Donate</a>
 </section>
 </main>
@@ -212,7 +212,7 @@ menu.addEventListener('click', () => { const open = nav.classList.toggle('open')
 nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }));
 
 // "Get your own server" only shows when there is a link for it.
-fetch('https://loving-client-source-production.up.railway.app/api/status').then(r => r.json()).then(s => { const u = s.hosting && s.hosting.url; if (!/^https:\/\//.test(u || '')) return; const p = document.getElementById('own-server'); p.querySelector('a').href = u; p.hidden = false; }).catch(() => {});
+fetch('https://loving-client-source-production.up.railway.app/api/status').then(r => r.json()).then(s => { const l = (s.hostings || [s.hosting]).filter(h => h && /^https:\/\//.test(h.url || '')); if (!l.length) return; const p = document.getElementById('own-server'); l.forEach((h, i) => { const a = document.createElement('a'); a.className = 'lnk'; a.rel = 'sponsored noopener'; a.target = '_blank'; a.href = h.url; a.textContent = h.name; const d = document.createElement('span'); d.className = 'deal'; d.append(a); if (h.deal) d.append(': ' + h.deal); if (h.code) { const c = document.createElement('code'); c.textContent = h.code; d.append(h.deal ? ' with code ' : ': use code ', c); } p.querySelector('span').append(d); }); p.hidden = false; }).catch(() => {});
 
 // Search the answers: only the questions with your words stay.
 const find = document.getElementById('faq-find'), groups = [...document.querySelectorAll('.faq-group')];

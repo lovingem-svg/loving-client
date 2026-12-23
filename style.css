@@ -31,6 +31,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .nav nav a:hover,.nav nav a[aria-current]{color:var(--rose-dark)}
 .nav-download{font-size:15px;font-weight:800;background:var(--ink);color:var(--paper);padding:12px 16px;white-space:nowrap}
 .nav-download:hover{background:var(--rose);color:var(--on-rose)}
+.nav-donate{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:800;background:var(--rose);color:var(--on-rose);padding:12px 16px;white-space:nowrap}
+.nav-donate:hover{background:var(--rose-hover)}
+.nav-donate svg,.donate .button svg{width:16px;height:14px;fill:currentColor;flex:none}
 .menu{display:none;background:none;border:2px solid var(--line2);width:46px;height:44px;color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
 
 /* The light and dark switch: both choices are always there to see, the one that is on is filled in. */
@@ -184,6 +187,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .footer-bottom b{color:#eee6dc}
 .footer-bottom a{text-decoration:underline;text-underline-offset:2px}
 
+/* ---------- donate ---------- */
+.donate{background:var(--band);color:var(--band-ink);display:flex;align-items:center;justify-content:space-between;gap:40px;padding:56px max(calc((100% - 1200px)/2),4%)}
+.donate h2{font:400 clamp(36px,4.4vw,54px)/1.05 var(--display);letter-spacing:-1.5px;margin:0 0 12px}
+.donate h2 em{color:var(--rose)}
+.donate p{margin:0;max-width:600px;font-size:17px;color:var(--band-muted)}
+.donate .button{gap:12px;font-size:19px;padding:19px 32px;flex:none}
+
 /* ---------- smaller screens ---------- */
 @media(max-width:1120px){
   .nav nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 4% 16px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 12px 20px var(--shadow)}
@@ -208,6 +218,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
   .nav{height:68px;gap:10px;padding:0 4%}
   .nav nav{top:68px}
   .nav-download{display:none}
+  .nav-donate{padding:11px 12px}
+  .donate{flex-direction:column;align-items:stretch;gap:24px;padding:48px 4%}
+  .donate .button{justify-content:center}
   .hero{grid-template-columns:1fr;padding:46px 4% 46px;gap:36px;min-height:0}
   .hero h1{font-size:clamp(44px,13vw,68px)}
   .hero-text{font-size:17px}
@@ -241,6 +254,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
   .more-features>div:last-child{border-bottom:0}
   .hero-pixel-note{display:none}
 }
+@media(max-width:430px){.nav .brand span{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
 /* ---------- support forum (keep these names the same as in support.js) ---------- */

@@ -192,6 +192,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .donate h2{font:400 clamp(36px,4.4vw,54px)/1.05 var(--display);letter-spacing:-1.5px;margin:0 0 12px}
 .donate h2 em{color:var(--rose)}
 .donate p{margin:0;max-width:600px;font-size:17px;color:var(--band-muted)}
+#own-server{margin-top:20px}#own-server b{color:var(--band-ink)}#own-server a{color:var(--rose);text-decoration:underline;font-weight:700}
 .donate .button{gap:12px;font-size:19px;padding:19px 32px;flex:none}
 
 /* ---------- smaller screens ---------- */

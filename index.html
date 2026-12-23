@@ -7,7 +7,8 @@
 <meta name="description" content="Loving Client is a free Minecraft: Java Edition launcher with personal themes, profiles, mods, in-game tools and more.">
 <title>Loving Client — Make Minecraft feel like yours</title>
 <link rel="icon" href="assets/logo.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=108">
+<script src="theme.js?v=108"></script>
 </head>
 <body>
 <header class="nav">
@@ -19,7 +20,7 @@
     <a href="#faq">FAQ</a>
     <a href="support.html">Support</a>
   </nav>
-  <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+  <div class="mode" role="group" aria-label="Page colors"><button type="button" data-mode="light" aria-pressed="false"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8 0h2v3H8zM8 15h2v3H8zM0 8h3v2H0zM15 8h3v2h-3zM2 2h2v2H2zM14 2h2v2h-2zM2 14h2v2H2zM14 14h2v2h-2zM6 5h6v1h1v6h-1v1H6v-1H5V6h1z"/></svg>Light</button><button type="button" data-mode="dark" aria-pressed="false"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 1h3v2H9v2H8v5h1v1h1v1h5v-1h2v2h-1v2h-2v1h-2v1H7v-1H5v-1H3v-2H2v-2H1V7h1V5h1V3h2V2h2z"/></svg>Dark</button></div>
   <a class="nav-download" href="#download">Get the launcher <span>↘</span></a>
   <button class="menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
 </header>
@@ -37,7 +38,7 @@
     <div class="hero-meta"><span>Windows + macOS</span><b>·</b><span>Minecraft: Java Edition</span><b>·</b><span>No subscription</span></div>
   </div>
   <div class="hero-art">
-    <div class="hero-image"><img src="assets/launcher-home.webp" alt="The Loving Client launcher home screen"></div>
+    <div class="hero-image"><img src="assets/launcher-home.webp?v=108" alt="The Loving Client launcher home screen"></div>
     <div class="hero-sticker"><span class="sticker-heart">♥</span><span><b>Your game, your rules.</b><small>Made by @rma</small></span></div>
     <div class="hero-pixel-note">A LITTLE MORE YOU<br><span>EVERY TIME YOU OPEN IT</span></div>
   </div>
@@ -46,7 +47,7 @@
 <div class="notice-bar"><span class="notice-mark">i</span><p>Loving Client is for Minecraft: Java Edition. Sign in through Microsoft with an account that owns the game. No offline or cracked mode. Minecraft files are downloaded from Mojang, not hosted by us.</p></div>
 
 <section class="quick-list" aria-label="A few things inside Loving Client">
-  <span>46 themes to start with</span><i>✳</i><span>114 wearable extras</span><i>✳</i><span>72 original emotes</span><i>✳</i><span>100 in-game modules</span>
+  <span>46 themes to start with</span><i>✳</i><span>117 wearable extras</span><i>✳</i><span>76 original emotes</span><i>✳</i><span>101 in-game modules</span>
 </section>
 
 <section class="section features" id="features">
@@ -58,26 +59,26 @@
   <div class="feature-list">
     <article class="feature feature-main">
       <div class="feature-copy"><span class="feature-count">01 / MAKE YOURSELF AT HOME</span><h3>Make the launcher<br>look like <em>you.</em></h3><p>Start with one of 46 looks, from coquette to emo to Y2K. Then change the colors, fonts, icons, stickers, bars and backgrounds. Use your own pictures or videos, too.</p></div>
-      <img src="assets/look-coquette.webp" alt="Loving Client using its pink Coquette theme" loading="lazy">
+      <img src="assets/look-coquette.webp?v=108" alt="Loving Client using its pink Coquette theme" loading="lazy">
     </article>
     <article class="feature feature-reverse">
       <div class="feature-copy"><span class="feature-count">02 / YOUR OWN SPACE</span><h3>A profile page<br>with <em>personality.</em></h3><p>Make a page with your Minecraft skin, favorite servers, friends, songs and lists. Visitors can leave a message. A little throwback to having your own page on the internet.</p></div>
-      <img src="assets/my-page.webp" alt="A customizable Loving Client profile page" loading="lazy">
+      <img src="assets/my-page.webp?v=108" alt="A customizable Loving Client profile page" loading="lazy">
     </article>
     <article class="feature feature-small">
-      <div class="feature-copy"><span class="feature-count">03 / DRESS IT UP</span><h3>Hats, wings, tails<br>and <em>72 emotes.</em></h3><p>Pick from 114 accessories, adjust their color and size, or make your own emote pose. Supported items show in-game with other Loving Client players.</p></div>
-      <img src="assets/wardrobe.webp" alt="Loving Client wardrobe and wearable accessories" loading="lazy">
+      <div class="feature-copy"><span class="feature-count">03 / DRESS IT UP</span><h3>Hats, wings, tails<br>and <em>76 emotes.</em></h3><p>Pick from 117 accessories, adjust their color and size, or make your own emote pose. Supported items show in-game with other Loving Client players.</p></div>
+      <img src="assets/wardrobe.webp?v=108" alt="Loving Client wardrobe and wearable accessories" loading="lazy">
     </article>
     <article class="feature feature-small">
-      <div class="feature-copy"><span class="feature-count">04 / IN THE GAME</span><h3>Your tools,<br>right <em>there.</em></h3><p>Open the in-game menu with Right Shift on supported Minecraft 26.3 Fabric setups. Pick from 100 modules for HUD, chat, PvP, performance and more.</p></div>
-      <img src="assets/emotes.webp" alt="Loving Client emote selection screen" loading="lazy">
+      <div class="feature-copy"><span class="feature-count">04 / IN THE GAME</span><h3>Your tools,<br>right <em>there.</em></h3><p>Open the in-game menu with Right Shift on supported Minecraft 26.3 Fabric setups. Pick from 101 modules for HUD, chat, PvP, performance and more.</p></div>
+      <img src="assets/emotes.webp?v=108" alt="Loving Client emote selection screen" loading="lazy">
     </article>
   </div>
   <div class="more-features">
-    <div><img src="assets/icons/planet.png" alt=""><b>Profiles & mod loaders</b><p>Vanilla, Fabric, Forge, NeoForge and Quilt. Browse Modrinth and CurseForge or add your own files.</p></div>
+    <div><img src="assets/icons/planet.png" alt=""><b>Profiles &amp; mod loaders</b><p>Vanilla, Fabric, Forge, NeoForge and Quilt. Browse Modrinth and CurseForge or add your own files.</p></div>
     <div><img src="assets/icons/lightning.png" alt=""><b>Performance options</b><p>FPS Boost, Smart FPS and version-specific performance packs. Your settings come back when you switch a feature off.</p></div>
     <div><img src="assets/icons/claude.png" alt=""><b>LIA, your game helper</b><p>Get help with crash reports, compatible mods, performance and Minecraft questions.</p></div>
-    <div><img src="assets/icons/cassette.png" alt=""><b>Music & friends</b><p>Launcher music, Spotify with live lyrics, Discord status and quick ways to join friends.</p></div>
+    <div><img src="assets/icons/cassette.png" alt=""><b>Music &amp; friends</b><p>Launcher music, Spotify with live lyrics, Discord status and quick ways to join friends.</p></div>
   </div>
 </section>
 
@@ -85,14 +86,14 @@
   <div class="gallery-head">
     <div class="section-label"><span>02</span><span>TAKE A PEEK</span><span class="label-line"></span></div>
     <h2>It can look<br><em>however you like.</em></h2>
-    <p>These are real screens from Loving Client 1.0.7. Same launcher, different personalities. The default look is always there when you want it back.</p>
+    <p>These are real screens from Loving Client 1.0.8. Same launcher, different personalities. The default look is always there when you want it back.</p>
   </div>
   <div class="gallery-grid">
-    <figure class="gallery-large"><img src="assets/launcher-home.webp" alt="Loving Client home screen" loading="lazy"><figcaption><b>The home screen</b><span>Move things around. Make it yours.</span></figcaption></figure>
-    <figure><img src="assets/customize.webp" alt="Loving Client customization options" loading="lazy"><figcaption><b>Make the details yours</b><span>Colors, fonts, icons and more.</span></figcaption></figure>
-    <figure><img src="assets/version-picker.png" alt="Minecraft version selection in Loving Client" loading="lazy"><figcaption><b>Pick your version</b><span>Keep your setups organized.</span></figcaption></figure>
-    <figure><img src="assets/store.png" alt="Loving Client creator store" loading="lazy"><figcaption><b>The store</b><span>Discover community-made extras.</span></figcaption></figure>
-    <figure><img src="assets/music.png" alt="Loving Client music player" loading="lazy"><figcaption><b>Music while you play</b><span>Your soundtrack, in one place.</span></figcaption></figure>
+    <figure class="gallery-large"><img src="assets/launcher-home.webp?v=108" alt="Loving Client home screen" loading="lazy"><figcaption><b>The home screen</b><span>Move things around. Make it yours.</span></figcaption></figure>
+    <figure><img src="assets/customize.webp?v=108" alt="Loving Client customization options" loading="lazy"><figcaption><b>Make the details yours</b><span>Colors, fonts, icons and more.</span></figcaption></figure>
+    <figure><img src="assets/version-picker.webp?v=108" alt="Minecraft version selection in Loving Client" loading="lazy"><figcaption><b>Pick your version</b><span>Keep your setups organized.</span></figcaption></figure>
+    <figure><img src="assets/store.webp?v=108" alt="Loving Client creator store" loading="lazy"><figcaption><b>The store</b><span>Discover community-made extras.</span></figcaption></figure>
+    <figure><img src="assets/music.webp?v=108" alt="Loving Client music player" loading="lazy"><figcaption><b>Music while you play</b><span>Your soundtrack, in one place.</span></figcaption></figure>
   </div>
 </section>
 
@@ -102,15 +103,15 @@
   <div class="download-grid">
     <article class="download-panel">
       <div class="platform-title"><span class="platform-icon">⊞</span><div><h3>Windows</h3><p>Windows 10 and Windows 11</p></div></div>
-      <a class="download-button recommended" href="https://github.com/lovingem-svg/loving-client/releases/download/v1.0.7/LovingClient-Setup.exe">Windows installer <span>↓</span></a>
-      <a class="download-button" href="https://github.com/lovingem-svg/loving-client/releases/download/v1.0.7/LovingClient-Portable.exe">Windows portable <span>↓</span></a>
+      <a class="download-button recommended" href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-Setup.exe">Windows installer <span>↓</span></a>
+      <a class="download-button" href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-Portable.exe">Windows portable <span>↓</span></a>
       <p class="download-hint">The installer is the easiest option for most people.</p>
     </article>
     <article class="download-panel">
       <div class="platform-title"><span class="platform-icon">⌘</span><div><h3>macOS</h3><p>Choose the build for your Mac</p></div></div>
-      <a class="download-button recommended" href="https://github.com/lovingem-svg/loving-client/releases/download/v1.0.7/LovingClient-mac-arm64.dmg">Apple Silicon Mac <span>↓</span></a>
-      <a class="download-button" href="https://github.com/lovingem-svg/loving-client/releases/download/v1.0.7/LovingClient-mac-x64.dmg">Intel Mac <span>↓</span></a>
-      <a class="download-button" href="https://github.com/lovingem-svg/loving-client/releases/download/v1.0.7/LovingClient-mac-legacy-x64.dmg">Legacy Intel Mac <span>↓</span></a>
+      <a class="download-button recommended" href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-mac-arm64.dmg">Apple Silicon Mac <span>↓</span></a>
+      <a class="download-button" href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-mac-x64.dmg">Intel Mac <span>↓</span></a>
+      <a class="download-button" href="https://github.com/lovingem-svg/loving-client/releases/latest/download/LovingClient-mac-legacy-x64.dmg">Legacy Intel Mac <span>↓</span></a>
       <p class="download-hint"><b>First launch:</b> Right-click Loving Client and choose Open, or go to System Settings → Privacy &amp; Security → Open Anyway.</p>
     </article>
   </div>
@@ -119,48 +120,101 @@
 
 <section class="faq-section" id="faq">
   <div class="section-label"><span>04</span><span>THE PRACTICAL BITS</span><span class="label-line"></span></div>
-  <div class="faq-layout"><div class="faq-title"><h2>Good to<br><em>know.</em></h2><p>A few answers before you install.</p><img src="assets/banner-night.png" alt="" loading="lazy"></div>
+  <div class="faq-layout">
+  <div class="faq-title">
+    <h2>Good to<br><em>know.</em></h2>
+    <p>Straight answers about safety, cost, servers and what to do when something breaks.</p>
+    <label class="faq-search">Search the answers<input type="search" id="faq-find" placeholder="For example: password" autocomplete="off"></label>
+    <nav class="faq-jump" aria-label="Question topics">
+      <a href="#faq-start">Start here</a>
+      <a href="#faq-safety">Safety and privacy</a>
+      <a href="#faq-game">In the game</a>
+      <a href="#faq-cost">Cost</a>
+      <a href="#faq-fix">When something goes wrong</a>
+    </nav>
+  </div>
   <div class="faq-list">
-    <details><summary>What is Loving Client?</summary><p>Loving Client is an independent, third-party launcher and in-game client for Minecraft: Java Edition. It combines profile management, mod and pack browsing, customization, performance features and optional integrations.</p></details>
-    <details><summary>How do I sign in?</summary><p>Choose Add account in the launcher. Your browser opens Microsoft's own sign-in page. Use the Microsoft account that owns Minecraft: Java Edition. Loving Client never sees your password.</p></details>
-    <details><summary>Do I have to use every feature?</summary><p>No. Themes, profile pages, accessories and in-game modules are optional. Keep the default look and only turn on the tools you want.</p></details>
-    <details><summary>Which Minecraft versions work?</summary><p>The launcher supports releases from 1.12.1 through the newest release. The in-game menu with 100 modules, plus in-game hats and wings, is for Minecraft 26.3 on Fabric.</p></details>
-    <details><summary>Are all in-game modules allowed on servers?</summary><p>Server rules vary. Some modules only change your own display, while features such as Free Look, Full Bright, Auto Fish, macros and Freecam may not be allowed on every server. Check the server's rules before using them.</p></details>
-    <details><summary>Is Loving Client free?</summary><p>Yes. The launcher is free to download and use. Optional creator content or purchases do not put the core launcher behind a subscription or activation key.</p></details>
-    <details><summary>Is this an official Minecraft product?</summary><p>No. Loving Client is an independent project. It is not affiliated with, endorsed by, sponsored by or approved by Mojang or Microsoft.</p></details>
-    <details><summary>Where can I get help?</summary><p>Visit the <a href="support.html">support forum</a> or email <a href="mailto:lovingclient@hotmail.com">lovingclient@hotmail.com</a>.</p></details>
+    <dl class="faq-facts">
+      <div><dt>Price</dt><dd>Free, no ads</dd></div>
+      <div><dt>Works with</dt><dd>Java Edition 1.12.1 to newest</dd></div>
+      <div><dt>You need</dt><dd>Your own Minecraft account</dd></div>
+      <div><dt>Made by</dt><dd>@rma, independent</dd></div>
+      <div><dt>Contact</dt><dd><a href="support.html">Forum</a> or <a href="mailto:lovingclient@hotmail.com">email</a></dd></div>
+      <div><dt>Answers checked</dt><dd>December 22, 2026</dd></div>
+    </dl>
+    <p class="faq-none" id="faq-none" hidden>Nothing found for that. Try another word, or <a class="lnk" href="support.html#ask">ask us in the forum</a>.</p>
+    <section class="faq-group" id="faq-start">
+      <h3>Start here</h3>
+      <details id="q-what"><summary>What is Loving Client?</summary><p>A free launcher for Minecraft: Java Edition. It keeps your versions, mods and worlds in tidy profiles, and you can change how nearly everything looks. On Minecraft 26.3 with Fabric it also adds an in-game menu with 101 modules.</p><p>It is made by one person, <b>@rma</b>, and it is not a Mojang or Microsoft product.</p></details>
+      <details id="q-need"><summary>What do I need to use it?</summary><ul><li>A Microsoft account that owns <b>Minecraft: Java Edition</b>. There is no offline or cracked mode.</li><li>A Windows 10 or 11 PC, or a Mac.</li><li>Internet for the first download of each version.</li></ul><p>It does not work on phones, consoles or with Bedrock Edition.</p></details>
+      <details id="q-file"><summary>Which file should I download?</summary><ul><li><b>Windows installer:</b> right for most people. It installs like any other app and updates itself when you say yes.</li><li><b>Windows portable:</b> nothing to install. It keeps everything in a folder called <code>LovingData</code> next to the file, so it fits on a USB stick.</li><li><b>Mac:</b> open the Apple menu, then About This Mac. If it says Apple M1 or higher, take <b>Apple Silicon</b>. If it says Intel, take <b>Intel Mac</b> for macOS 12 or newer, or <b>Legacy</b> for macOS 10.15 and 11. The very newest Minecraft versions may not run on those older Macs.</li></ul></details>
+      <details id="q-java"><summary>Do I have to install Java, Fabric or Forge first?</summary><p>No. The launcher downloads the right Java for each Minecraft version and sets up Fabric, Forge, NeoForge or Quilt for you.</p></details>
+      <details id="q-import"><summary>Can I bring my worlds and mods from another launcher?</summary><p>Yes. It can import from the official launcher, Prism Launcher, CurseForge and the Modrinth App. It makes a copy, so your old launcher keeps working exactly as before.</p></details>
+      <details id="q-versions"><summary>Which Minecraft versions work?</summary><p>The launcher starts every release from 1.12.1 up to the newest one. The in-game menu, and seeing hats and wings on players, is for Minecraft 26.3 on Fabric.</p></details>
+    </section>
+    <section class="faq-group" id="faq-safety">
+      <h3>Safety and privacy</h3>
+      <details id="q-password"><summary>Can you see my Microsoft password?</summary><p>No. You type it on Microsoft’s own page in your browser, never inside the launcher. Your computer gets a sign-in token from Microsoft, stores it encrypted, and never sends it to our server.</p></details>
+      <details id="q-smartscreen"><summary>Windows says “Windows protected your PC”. Why?</summary><p>Windows shows this for apps that don’t have a paid signing certificate yet, and Loving Client doesn’t have one. If you got the file from the download buttons on this page, click <b>More info</b>, then <b>Run anyway</b>.</p><p>If someone sent you the file in a chat or you found it on another website, don’t run it. Get a fresh one here.</p></details>
+      <details id="q-real"><summary>How do I check that my download is the real one?</summary><p>Our only downloads are on our <a href="https://github.com/lovingem-svg/loving-client/releases">GitHub releases page</a>, which is also where the buttons on this site lead. GitHub shows a <b>SHA-256</b> code next to each file. To compare it on Windows, open PowerShell in your Downloads folder and run:</p><p><code>Get-FileHash .\LovingClient-Setup.exe</code></p><p>If both codes are the same, nobody changed the file.</p></details>
+      <details id="q-mac"><summary>My Mac says it can’t open Loving Client.</summary><p>The Mac app isn’t signed with an Apple certificate, so the Mac asks once. Right-click the app and choose <b>Open</b>, or go to System Settings, Privacy &amp; Security, and click <b>Open Anyway</b>. The Mac versions get less testing than the Windows one, so please <a href="support.html">tell us</a> if something is off.</p></details>
+      <details id="q-data"><summary>What does the Loving server know about me?</summary><p>A random ID for your computer, your Hearts and items, and the things you choose to share: your profile page, friends, looks, emotes and forum posts. Friends you accepted can see if you’re online and on which server. You can turn off showing the server.</p><p>Your playtime stays on your computer. We don’t sell data. The full list is in the <a href="https://loving-client-source-production.up.railway.app/privacy">privacy page</a>.</p></details>
+      <details id="q-delete"><summary>How do I get my data deleted?</summary><p>Write to <a href="mailto:lovingclient@hotmail.com">lovingclient@hotmail.com</a> and ask. You can also change or clear your profile page and display name yourself at any time.</p></details>
+      <details id="q-source"><summary>Is the code open source?</summary><p>No. The code is private and all rights are reserved. That also means nobody else is allowed to hand out changed copies, so a “modded Loving Client” from somewhere else isn’t from us.</p></details>
+    </section>
+    <section class="faq-group" id="faq-game">
+      <h3>In the game</h3>
+      <details id="q-menu"><summary>How do I open the in-game menu?</summary><p>Start a Minecraft 26.3 profile with Fabric and press <b>Right Shift</b>. The modules start switched off, so nothing changes until you turn something on. Click a module to see its settings.</p></details>
+      <details id="q-ban"><summary>Can I get banned for using it?</summary><p>That depends on the server. Things like a different crosshair, the armor display or keystrokes only change your own screen. These are <b>not allowed on every server</b>: Free Look, Full Bright, Auto Fish, macros, Freecam and Entity Outliner. Read the server’s rules first and leave them off if you’re not sure.</p><p>Loving Client doesn’t hide itself from servers and doesn’t try to get around anti-cheat.</p></details>
+      <details id="q-see"><summary>Do other players see my hats, wings and emotes?</summary><p>Hats, wings and tails: yes, for other Loving Client players on Minecraft 26.3. Emotes: yes, for players who have Loving Client or the Emotecraft mod, when the server lets emotes through. Everyone else just sees your normal skin.</p></details>
+      <details id="q-fps"><summary>Will I get more FPS?</summary><p>Often, but nobody can promise a number, because it depends on your computer, your settings and the world. The performance pack adds well-known mods such as Sodium and Lithium, and you can switch it off again at any time.</p></details>
+      <details id="q-mods"><summary>Can I use my own mods and modpacks?</summary><p>Yes. Search Modrinth and CurseForge inside the launcher, or drop your own files into a profile. If two mods don’t get along, the launcher warns you where it can and can undo the last change.</p></details>
+      <details id="q-append"><summary>What is SRP Append?</summary><p>A helper for roleplay chat. Write a message longer than Minecraft allows and it splits it for you, ends each part with <code>--</code> and sends the rest by itself, up to 6 extra parts. You find it under Right Shift, Chat, SRP Append, where you can change how it splits, marks and waits. The server’s own rules for long messages still count.</p></details>
+    </section>
+    <section class="faq-group" id="faq-cost">
+      <h3>Cost</h3>
+      <details id="q-free"><summary>Is it really free?</summary><p>Yes. There is no subscription, no activation key and no ads. You only need to own Minecraft, which you buy from Mojang and Microsoft, not from us.</p></details>
+      <details id="q-hearts"><summary>What are Hearts?</summary><p>Points inside Loving Client. You earn them for free with daily rewards and achievements and spend them on extras in the store. All of our own hats, wings and emotes are free, and nothing is sold for real money right now.</p></details>
+    </section>
+    <section class="faq-group" id="faq-fix">
+      <h3>When something goes wrong</h3>
+      <details id="q-crash"><summary>Minecraft crashed. What now?</summary><p>The launcher opens a window that explains the crash in plain words. From there you can undo your last mod change, start once in <b>safe mode</b> without mods, or ask LIA about it. Your worlds are not touched by any of this.</p></details>
+      <details id="q-lia"><summary>What is LIA, and where do my questions go?</summary><p>LIA is the helper in the launcher. The free LIA answers on your own computer and needs no key. If you add your own Claude key, or if the Claude helper on our server is switched on, your questions go to Anthropic, the company behind Claude. Never write passwords or private things to any assistant.</p></details>
+      <details id="q-update"><summary>How do updates work?</summary><p>The launcher tells you when a new version is ready and asks first. Click <b>Update now</b> and it restarts by itself. Your profiles, worlds and settings stay.</p></details>
+      <details id="q-uninstall"><summary>How do I remove it?</summary><p>On Windows: Settings, Apps, Loving Client, Uninstall. On a Mac: drag it to the Trash. Your worlds and settings stay in a folder in case you come back:</p><ul><li>Windows: <code>%APPDATA%\.loving</code></li><li>Mac: <code>~/Library/Application Support/LovingClient</code></li></ul><p>Copy your worlds somewhere safe before you delete that folder.</p></details>
+      <details id="q-official"><summary>Is this an official Minecraft product?</summary><p>No. Loving Client is an independent project. It is not approved by or associated with Mojang or Microsoft.</p></details>
+      <details id="q-help"><summary>Where can I get help from a person?</summary><p>Ask in the <a href="support.html">support forum</a>. You don’t need an account. For anything private, write to <a href="mailto:lovingclient@hotmail.com">lovingclient@hotmail.com</a>.</p></details>
+    </section>
+    <p class="faq-more">Didn’t find your answer? <a href="support.html#ask">Ask a question in the support forum</a>. No account needed.</p>
   </div></div>
 </section>
 </main>
 
 <footer class="footer">
-  <div class="footer-top"><a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Loving Client</span></a><p>A little corner of Minecraft, made by @rma.</p><a href="#top">Back to top ↑</a></div>
-  <div class="footer-bottom"><span><b>NOT AN OFFICIAL MINECRAFT PRODUCT.</b> NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</span><span><a href="support.html">Support</a> · <a href="mailto:lovingclient@hotmail.com">Contact</a> · © <span id="year"></span> Loving Client</span></div>
+  <div class="footer-top"><a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Loving Client</span></a><p>A little corner of Minecraft, made by @rma.</p><div class="footer-mode"><span>Page colors</span><div class="mode" role="group" aria-label="Page colors"><button type="button" data-mode="light" aria-pressed="false"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M8 0h2v3H8zM8 15h2v3H8zM0 8h3v2H0zM15 8h3v2h-3zM2 2h2v2H2zM14 2h2v2h-2zM2 14h2v2H2zM14 14h2v2h-2zM6 5h6v1h1v6h-1v1H6v-1H5V6h1z"/></svg>Light</button><button type="button" data-mode="dark" aria-pressed="false"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 1h3v2H9v2H8v5h1v1h1v1h5v-1h2v2h-1v2h-2v1h-2v1H7v-1H5v-1H3v-2H2v-2H1V7h1V5h1V3h2V2h2z"/></svg>Dark</button></div></div><a href="#top">Back to top ↑</a></div>
+  <div class="footer-bottom"><span><b>NOT AN OFFICIAL MINECRAFT PRODUCT.</b> NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</span><span><a href="https://loving-client-source-production.up.railway.app/terms">Terms</a> · <a href="https://loving-client-source-production.up.railway.app/privacy">Privacy</a> · <a href="https://loving-client-source-production.up.railway.app/refunds">Refunds</a> · <a href="support.html">Support</a> · <a href="mailto:lovingclient@hotmail.com">Contact</a> · © <span id="year"></span> Loving Client</span></div>
 </footer>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
-const themeToggle = document.querySelector('.theme-toggle');
-const savedTheme = localStorage.getItem('loving-client-theme');
-if (savedTheme === 'dark') document.body.dataset.theme = 'dark';
-function updateThemeButton() {
-  const dark = document.body.dataset.theme === 'dark';
-  themeToggle.setAttribute('aria-pressed', String(dark));
-  themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-  themeToggle.querySelector('.theme-icon').textContent = dark ? '☀' : '☾';
-  themeToggle.querySelector('.theme-label').textContent = dark ? 'Light mode' : 'Dark mode';
-}
-updateThemeButton();
-themeToggle.addEventListener('click', () => {
-  const dark = document.body.dataset.theme !== 'dark';
-  if (dark) document.body.dataset.theme = 'dark';
-  else delete document.body.dataset.theme;
-  localStorage.setItem('loving-client-theme', dark ? 'dark' : 'light');
-  updateThemeButton();
-});
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('.nav nav');
 menu.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); });
 nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }));
+
+// Search the answers: only the questions with your words stay.
+const find = document.getElementById('faq-find'), groups = [...document.querySelectorAll('.faq-group')];
+find.addEventListener('input', () => {
+  const words = find.value.toLowerCase().split(/\s+/).filter(Boolean); let any = false;
+  for (const g of groups) {
+    let some = false;
+    for (const d of g.querySelectorAll('details')) { const hit = words.every(w => d.textContent.toLowerCase().includes(w)); d.hidden = !hit; d.open = hit && words.length > 0 && find.value.trim().length > 2; some ||= hit; }
+    g.hidden = !some; any ||= some;
+  }
+  document.getElementById('faq-none').hidden = any;
+});
+// A link to one question (like #q-ban) opens it.
+const openLinked = () => { const d = location.hash.startsWith('#q-') && document.getElementById(location.hash.slice(1)); if (d) { d.open = true; d.scrollIntoView({ block: 'center' }); } };
+addEventListener('hashchange', openLinked); openLinked();
 </script>
 </body>
 </html>

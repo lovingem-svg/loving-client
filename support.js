@@ -47,8 +47,8 @@ async function one(id, key) {
   const p = r.post; const link = r.mine ? `${location.origin}${location.pathname}#${p.id}.${key}` : '';
   app.innerHTML = `<button class="button secondary" data-go="">← All questions</button><h2 style="font-size:clamp(24px,4vw,34px);letter-spacing:-1px;margin:22px 0 10px;overflow-wrap:anywhere">${esc(p.title)}</h2><div>${status(p)}<span class="meta">${esc(p.topic)}</span></div>
     ${p.shown ? '' : '<p class="keep">Only you can see this for now. The team looks at it first, because it has a link in it or because every question gets checked.</p>'}
-    <div class="msg"><span class="meta"><b style="color:var(--text)">${esc(p.nick)}</b> · ${ago(p.at)}</span><p>${esc(p.body)}</p></div>
-    ${p.list.map(x => `<div class="msg ${x.staff ? 'team' : ''}"><span class="meta"><b style="color:${x.staff ? 'var(--pink2)' : 'var(--text)'}">${esc(x.nick)}</b>${x.staff ? ' · team' : ''} · ${ago(x.at)}</span><p>${esc(x.body)}</p></div>`).join('')}
+    <div class="msg"><span class="meta"><b style="color:var(--ink)">${esc(p.nick)}</b> · ${ago(p.at)}</span><p>${esc(p.body)}</p></div>
+    ${p.list.map(x => `<div class="msg ${x.staff ? 'team' : ''}"><span class="meta"><b style="color:${x.staff ? 'var(--rose-dark)' : 'var(--ink)'}">${esc(x.nick)}</b>${x.staff ? ' · team' : ''} · ${ago(x.at)}</span><p>${esc(x.body)}</p></div>`).join('')}
     ${r.mine ? `<div class="keep">This is your question. To open it on another device, keep this private link. Whoever has it can write here as you.<input readonly value="${esc(link)}" aria-label="Private link" onclick="this.select()"></div>${p.status === 'closed' ? '' : `<form id="reply" data-id="${p.id}"><label for="f-more">Add something</label><textarea id="f-more" name="body" maxlength="3000" style="min-height:100px"></textarea><p class="err" id="err" role="alert"></p><button class="button primary">Send</button></form>`}` : `<p class="note">Do you have the same problem? <a class="lnk" href="#ask">Ask your own question</a>, so we can help with yours too.</p>`}`;
 }
 function show() { const h = decodeURIComponent(location.hash.slice(1)); const m = /^(\d+)(?:\.([a-f0-9]{24}))?$/.exec(h); if (h === 'ask') ask(); else if (m) one(m[1], m[2]); else list(); }
@@ -68,5 +68,5 @@ document.addEventListener('submit', async e => {
 });
 addEventListener('hashchange', show); addEventListener('popstate', () => { if (!location.hash) show(); });
 document.getElementById('year').textContent = new Date().getFullYear();
-document.querySelector('.menu').addEventListener('click', () => document.querySelector('nav').classList.toggle('open'));
+{ const m = document.querySelector('.menu'), n = document.querySelector('.nav nav'); m.addEventListener('click', () => m.setAttribute('aria-expanded', String(n.classList.toggle('open')))); }
 show();

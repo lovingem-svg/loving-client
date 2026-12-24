@@ -142,6 +142,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 @media (max-width:760px){.blue-box{grid-template-columns:1fr;padding:16px}.blue-box ol{grid-column:1;grid-row:auto}}
 .download-hint{font-size:15px;line-height:1.65;color:var(--muted);margin:15px 0 0}
 .download-hint b{color:var(--ink)}
+.more-dl{margin-top:14px;font-size:15px}.more-dl summary{cursor:pointer;color:var(--rose-dark);font-weight:700}
+.versions{margin-top:40px}.versions h3{font:400 30px/1.15 var(--display);letter-spacing:-.5px;margin:0 0 16px}.versions-scroll{overflow-x:auto}
+.versions table{width:100%;border-collapse:collapse;background:var(--field);border:1px solid var(--line2);font-size:16px;line-height:1.45}.versions th,.versions td{padding:13px 16px;border-top:1px solid var(--line);text-align:left;font-weight:400;color:var(--muted)}
+.versions thead th{border-top:0;background:var(--card);color:var(--ink);font-weight:700;vertical-align:bottom}.versions thead small{display:block;font:14px var(--mono);color:var(--label);margin-top:3px}.versions tbody th{color:var(--ink)}.versions .y{color:var(--ink);font-weight:700}.versions .y:before{content:"✓ ";color:var(--rose-dark)}
+@media(max-width:560px){.versions th,.versions td{padding:11px 9px}.versions table{font-size:15px}}
 .download-bottom{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin-top:24px;font-size:15px;color:var(--muted)}
 .download-bottom a,.lnk{color:var(--rose-dark);text-decoration:underline;text-underline-offset:3px}
 .download-bottom-spacer{flex:1}

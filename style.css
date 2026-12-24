@@ -134,6 +134,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,t
 .download-button.recommended{background:var(--rose);border-color:var(--rose);color:var(--on-rose)}
 .download-button.recommended span{color:var(--on-rose)}
 .download-button.recommended:hover{background:var(--rose-hover)}
+.blue-box{display:grid;grid-template-columns:1fr auto;gap:6px 34px;align-items:center;margin:0 0 18px;padding:20px 24px;background:var(--paper2);border:2px solid #4b9bff;border-radius:14px}
+.blue-box>b{font-size:19px;color:var(--ink);grid-column:1}
+.blue-box p{font-size:15px;line-height:1.6;color:var(--muted);margin:0;grid-column:1}
+.blue-box ol{grid-column:2;grid-row:1/4;margin:0;padding:14px 20px 14px 38px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:17px;line-height:1.9;color:var(--ink)}
+.blue-box .blue-small{font-size:13px}
+@media (max-width:760px){.blue-box{grid-template-columns:1fr;padding:16px}.blue-box ol{grid-column:1;grid-row:auto}}
 .download-hint{font-size:15px;line-height:1.65;color:var(--muted);margin:15px 0 0}
 .download-hint b{color:var(--ink)}
 .download-bottom{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px;margin-top:24px;font-size:15px;color:var(--muted)}

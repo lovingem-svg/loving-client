@@ -1,0 +1,30 @@
+/* The old website after the move: one card on a picture from the game, in the colors, letters and stitches of the new website. */
+@font-face{font-family:Gelasio;font-display:swap;src:url(gelasio-400.woff2) format("woff2")}
+@font-face{font-family:Gelasio;font-style:italic;font-display:swap;src:url(gelasio-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Jersey 10";font-display:swap;src:url(x-jersey-10.woff2) format("woff2")}
+@font-face{font-family:Inter;font-display:swap;src:url(inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(inter-600.woff2) format("woff2")}
+:root{color-scheme:light;--panel:#ffffff;--soft:#fdecf0;--text:#3d2430;--mut:#726069;--link:#c43259;--btn:#d73761;--onbtn:#ffffff;--stitch:#ef3d6c73;--sky:#83adf5}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--panel:#1f181e;--soft:#2e2029;--text:#fbeef3;--mut:#b0a5ab;--link:#ff5c86;--btn:#ff5c86;--onbtn:#1b1519;--stitch:#ff5c8673;--sky:#0c0d1c}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:flex;align-items:center;position:relative;background:var(--sky);color:var(--text);font:400 16px/1.6 Inter,system-ui,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+.scene{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:70% 62%}
+main{width:min(480px,calc(100% - 40px));margin:24px 0 24px max(20px,calc((100vw - 1200px)/2));padding:32px 36px;background:var(--panel);border-radius:14px;outline:1.5px dashed var(--stitch);outline-offset:-8px}
+.logo{display:block;width:128px;height:auto;margin-bottom:24px;image-rendering:pixelated}
+h1{margin:0 0 16px;font:400 clamp(32px,3.9vw,48px)/1.1 Gelasio,Georgia,serif;letter-spacing:-.015em;text-wrap:balance}
+h1 em{display:block;color:var(--link)}
+p,ul{margin:0 0 20px;text-wrap:pretty}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border-radius:28px;background:var(--btn);color:var(--onbtn);font:400 28px/1 "Jersey 10",Inter,sans-serif;text-decoration:none;transition:filter .15s}
+.btn:hover{filter:brightness(1.07)}
+a{color:var(--link);text-underline-offset:3px}
+.small{margin:20px 0 0;font-size:14px;line-height:1.5;color:var(--mut)}
+.mine{margin-bottom:20px;padding:16px 20px;background:var(--soft);border-radius:8px}.mine ul{margin:8px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px}.mine a{display:inline-block;padding:4px 0}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+[hidden]{display:none!important}
+@media (max-width:760px){
+  body{display:block;background:var(--soft)}
+  .scene{position:static;height:auto;max-height:46svh;object-position:50% 60%;display:block}
+  main{position:relative;width:auto;margin:-24px 16px 24px;padding:24px 20px}
+  .btn{width:100%;padding-inline:16px}
+}
